@@ -33,10 +33,12 @@
 3. Соберите образ бэкенда:
 
    docker build -t spbu_backend:latest ./backend
+   (или docker pull ghcr.io/stephanolizko/spbu_backend:latest)
 
 4. Соберите образ фронтенда:
 
    docker build -t spbu_frontend:latest ./frontend
+   (или docker pull ghcr.io/stephanolizko/spbu_frontend:latest)
 
 5. Создайте namespace и примените манифесты Kubernetes:
 
