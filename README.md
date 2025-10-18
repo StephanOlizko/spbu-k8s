@@ -42,10 +42,10 @@
 
 5. Создайте namespace и примените манифесты Kubernetes:
 
-   # сначала создаём namespace
+   сначала создаём namespace:
    kubectl apply -f k8s/namespace.yaml
 
-   # затем применяем остальные манифесты в этот namespace
+   :затем применяем остальные манифесты в этот namespace
    kubectl apply -f k8s/ -n spbu
 
 6. Проверяем Pods и Services в namespace `spbu`:
@@ -64,10 +64,10 @@
 
 Альтернатива: port-forward 
 
-   # посмотрите имя сервиса контроллера
+   посмотрите имя сервиса контроллера:
    kubectl -n ingress-nginx get svc
 
-   # проброс порта 8080 -> 80 контроллера ingress-nginx
+   проброс порта 8080 -> 80 контроллера ingress-nginx:
    kubectl -n ingress-nginx port-forward svc/ingress-nginx-controller 8080:80
 
 Открывайте в браузере:
